@@ -1,0 +1,43 @@
+# MIDI TempoWarp
+
+> Convert variable-tempo MIDI parts into fixed-BPM MIDI while preserving the natural timing of the original performance.
+
+Official website: https://tempowarp.github.io/
+Russian page: https://tempowarp.github.io/ru/
+
+## What it does
+
+MIDI TempoWarp transforms a MIDI part with changing or fluctuating tempo into a MIDI file with a constant BPM. It uses two MIDI inputs:
+
+- Note MIDI: the musical part to transform.
+- Reference Click MIDI: a MIDI file containing reference clicks that represent the timing of the original performance.
+
+The user chooses a target BPM and transformation settings. TempoWarp uses the reference clicks to build a time map and transform note positions. The result is a new MIDI file with a constant tempo.
+
+## What it is not
+
+TempoWarp is not ordinary quantization. It does not simply move every note to the nearest grid position. It uses the timing information between reference clicks to transform the MIDI part.
+
+TempoWarp processes MIDI files. It does not process audio files, extract MIDI notes from audio, or extract reference clicks from audio. It is not a DAW or a MIDI editor.
+
+## Use cases
+
+- MIDI parts converted from generative music audio.
+- Live performances with natural tempo variations.
+- Preparing variable-tempo MIDI for use in FL Studio and other DAWs that support MIDI import, including Android DAWs.
+
+## Platforms and languages
+
+- Windows 10/11
+- Android
+- English and Russian interfaces
+
+This website does not currently provide download links.
+
+## Privacy and availability
+
+TempoWarp is free to use and does not require registration or an internet connection. MIDI processing is performed locally on the user's device. MIDI files are not uploaded or sent to a server.
+
+## In-app instructions
+
+A step-by-step guide is available inside the application using the [?] button.

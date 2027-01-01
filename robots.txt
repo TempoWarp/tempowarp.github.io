@@ -1,0 +1,98 @@
+# Search and answer crawlers: allowed.
+# Known model-training crawlers are listed separately where their purpose is distinct.
+
+User-agent: *
+Allow: /
+
+# Google Search and Gemini apps grounding.
+# Google-Extended also permits certain Gemini training/grounding uses; see publishing notes.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Microsoft Bing and Copilot discovery.
+User-agent: Bingbot
+Allow: /
+
+# OpenAI / ChatGPT Search and user-requested page retrieval.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# OpenAI model-training crawler: not required for ChatGPT Search.
+User-agent: GPTBot
+Disallow: /
+
+# Anthropic / Claude Search and user-requested page retrieval.
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Anthropic model-training crawler: not required for Claude Search.
+User-agent: ClaudeBot
+Disallow: /
+
+# Perplexity Search and user-requested page retrieval.
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# You.com search.
+User-agent: YouBot
+Allow: /
+
+# Meta AI search index and user-requested fetching.
+User-agent: Meta-WebIndexer
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+# Meta-ExternalAgent has mixed direct-indexing and model-training/product uses.
+# Meta-WebIndexer is the dedicated Meta AI search crawler allowed above.
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+# Apple search crawling; Applebot-Extended is a model-training preference token.
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+# Amazon search and user-requested page retrieval; Amazonbot has broader product/training uses.
+User-agent: Amzn-SearchBot
+Allow: /
+
+User-agent: Amzn-User
+Allow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+# DuckDuckGo AI-assisted answers.
+User-agent: DuckAssistBot
+Allow: /
+
+# Mistral search index and user-requested retrieval.
+User-agent: MistralAI-Index
+User-agent: MistralAI-User
+Allow: /
+
+# Training / dataset crawlers, not needed for search.
+User-agent: MistralAI-Training
+User-agent: CCBot
+Disallow: /
+
+# Grok (xAI) and DeepSeek: no officially documented crawler names as of January 2027.
+# They have no separate group here, so the "User-agent: *" rule (Allow) applies.
+
+Sitemap: https://tempowarp.github.io/sitemap.xml
