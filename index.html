@@ -3,27 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MIDI TempoWarp | Convert Variable-Tempo MIDI to Fixed BPM</title>
-  <meta name="description" content="Convert variable-tempo MIDI to fixed BPM without ordinary quantization, using a note file and a reference-click file. For Windows 10/11 and Android.">
+  <title>MIDI TempoWarp | Variable-Tempo MIDI to Fixed BPM Converter</title>
+  <meta name="description" content="Convert variable-tempo MIDI, including MIDI made from AI-generated music, to fixed BPM without quantization. Needs note and click MIDI files.">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://tempowarp.github.io/">
   <link rel="alternate" hreflang="en" href="https://tempowarp.github.io/">
   <link rel="alternate" hreflang="ru" href="https://tempowarp.github.io/ru/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tempowarp.github.io/zh-cn/">
+  <link rel="alternate" hreflang="ko" href="https://tempowarp.github.io/ko/">
+  <link rel="alternate" hreflang="fr" href="https://tempowarp.github.io/fr/">
+  <link rel="alternate" hreflang="de" href="https://tempowarp.github.io/de/">
   <link rel="alternate" hreflang="x-default" href="https://tempowarp.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MIDI TempoWarp">
-  <meta property="og:title" content="MIDI TempoWarp | Convert Variable-Tempo MIDI to Fixed BPM">
-  <meta property="og:description" content="Convert variable-tempo MIDI parts into fixed-BPM MIDI while preserving natural timing. Not ordinary quantization.">
+  <meta property="og:title" content="MIDI TempoWarp | Variable-Tempo MIDI to Fixed BPM Converter">
+  <meta property="og:description" content="Convert variable-tempo MIDI, including MIDI made from AI-generated music, to fixed BPM without quantization. Needs note and click MIDI files.">
   <meta property="og:url" content="https://tempowarp.github.io/">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
   <meta property="og:image" content="https://tempowarp.github.io/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Dark cosmic nebula">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="MIDI TempoWarp | Convert Variable-Tempo MIDI to Fixed BPM">
-  <meta name="twitter:description" content="Convert variable-tempo MIDI to fixed BPM without ordinary quantization, using a note file and a reference-click file. For Windows 10/11 and Android.">
+  <meta name="twitter:title" content="MIDI TempoWarp | Variable-Tempo MIDI to Fixed BPM Converter">
+  <meta name="twitter:description" content="Convert variable-tempo MIDI, including MIDI made from AI-generated music, to fixed BPM without quantization. Needs note and click MIDI files.">
   <meta name="twitter:image" content="https://tempowarp.github.io/assets/social.jpg">
   <meta name="twitter:image:alt" content="Dark cosmic nebula">
   <meta name="theme-color" content="#090d19">
@@ -52,7 +60,7 @@
       <a href="#how-it-works">How it works</a>
       <a href="#use-cases">Use cases</a>
       
-      <a class="language-link" href="/ru/" lang="ru">Русский</a>
+      <details class="lang"><summary aria-label="Language: English">English</summary><ul><li><a href="/" lang="en" hreflang="en" aria-current="page">English</a></li><li><a href="/ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a></li><li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li></ul></details>
     </nav>
   </header>
 
@@ -61,6 +69,11 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="eyebrow-dot"></span> MIDI timing transformation</p>
         <h1>Variable-tempo MIDI.<br><span>Fixed BPM.</span></h1>
+        <!-- Чтобы включить загрузку, замените <button ... disabled> на <a class="download" href="/TempoWarp-Windows.zip" download> (для Android: /TempoWarp-Android.apk), </button> на </a> и удалите <small>. -->
+        <div class="downloads">
+          <button type="button" class="download" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8.5v8.5H3zM12.5 3H21v8.5h-8.5zM3 12.5h8.5V21H3zM12.5 12.5H21V21h-8.5z"/></svg><span>Download for Windows<small>Coming soon</small></span></button>
+          <button type="button" class="download" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a8 8 0 0 1 16 0zM7.6 8.2 6 5.5l1-.6 1.6 2.8zM16.4 8.2 18 5.5l-1-.6-1.6 2.8z"/></svg><span>Download for Android<small>Coming soon</small></span></button>
+        </div>
         <p class="hero-lead">Convert MIDI parts with changing tempo into a constant-BPM MIDI file while preserving the natural timing of the original performance.</p>
         <div class="hero-actions">
           
@@ -155,7 +168,7 @@
         <article class="use-card">
           
           <h3>AI-generated music</h3>
-          <p>Music created with generative tools can contain tempo variations. TempoWarp does not extract MIDI from audio. Once the audio has been converted into MIDI elsewhere, it can help adapt the resulting part to a fixed BPM.</p>
+          <p>Music created with generative tools can contain tempo variations. TempoWarp does not extract MIDI from audio. Once the audio has been converted into MIDI elsewhere, it can help adapt the resulting part to a fixed BPM. For example, MIDI exported from Suno Studio or Mureka can be the note file; a separate click MIDI is still required, and TempoWarp has no integration with these services.</p>
         </article>
         <article class="use-card">
           
@@ -206,19 +219,13 @@
         <h2>Bring changing tempo into a fixed-BPM workflow.</h2>
         <p>Free to use. No registration required. No internet connection required.</p>
       </div>
-      <!-- DOWNLOADS: удалите эту строку после публикации файлов в Releases
-      <div class="hero-actions">
-        <a class="button button-primary" href="https://github.com/TempoWarp/TempoWarp.github.io/releases/latest/download/MIDI-TempoWarp-Windows.zip">Download for Windows</a>
-        <a class="button button-primary" href="https://github.com/TempoWarp/TempoWarp.github.io/releases/latest/download/MIDI-TempoWarp-Android.apk">Download for Android</a>
-      </div>
-      и эту строку DOWNLOADS -->
     </section>
   </main>
 
   <footer class="site-footer">
     <a class="wordmark footer-wordmark" href="/"><img class="wordmark-mark" src="assets/logo.webp" alt="" width="34" height="34"><span>MIDI <strong>TempoWarp</strong></span></a>
     <p>All MIDI processing is performed locally on your device.</p>
-    <div class="footer-links"><a href="/ru/" lang="ru">Русский</a></div>
+    <div class="footer-links"><a href="/ru/" lang="ru">Русский</a><a href="/zh-cn/" lang="zh-CN">简体中文</a><a href="/ko/" lang="ko">한국어</a><a href="/fr/" lang="fr">Français</a><a href="/de/" lang="de">Deutsch</a></div>
   </footer>
 </body>
 </html>

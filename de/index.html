@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MIDI TempoWarp | Variables MIDI-Tempo in festes BPM umwandeln</title>
+  <meta name="description" content="MIDI mit variablem Tempo, auch aus KI-generierter Musik, ohne Quantisierung auf festes BPM umwandeln. Benötigt Noten- und Referenzklick-MIDI.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://tempowarp.github.io/de/">
+  <link rel="alternate" hreflang="en" href="https://tempowarp.github.io/">
+  <link rel="alternate" hreflang="ru" href="https://tempowarp.github.io/ru/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tempowarp.github.io/zh-cn/">
+  <link rel="alternate" hreflang="ko" href="https://tempowarp.github.io/ko/">
+  <link rel="alternate" hreflang="fr" href="https://tempowarp.github.io/fr/">
+  <link rel="alternate" hreflang="de" href="https://tempowarp.github.io/de/">
+  <link rel="alternate" hreflang="x-default" href="https://tempowarp.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MIDI TempoWarp">
+  <meta property="og:title" content="MIDI TempoWarp | Variables MIDI-Tempo in festes BPM umwandeln">
+  <meta property="og:description" content="MIDI mit variablem Tempo, auch aus KI-generierter Musik, ohne Quantisierung auf festes BPM umwandeln. Benötigt Noten- und Referenzklick-MIDI.">
+  <meta property="og:url" content="https://tempowarp.github.io/de/">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:image" content="https://tempowarp.github.io/assets/social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dunkler kosmischer Nebel">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MIDI TempoWarp | Variables MIDI-Tempo in festes BPM umwandeln">
+  <meta name="twitter:description" content="MIDI mit variablem Tempo, auch aus KI-generierter Musik, ohne Quantisierung auf festes BPM umwandeln. Benötigt Noten- und Referenzklick-MIDI.">
+  <meta name="twitter:image" content="https://tempowarp.github.io/assets/social.jpg">
+  <meta name="twitter:image:alt" content="Dunkler kosmischer Nebel">
+  <meta name="theme-color" content="#090d19">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "MIDI TempoWarp",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": ["Windows 10", "Windows 11", "Android"],
+    "description": "MIDI mit variablem Tempo, auch aus KI-generierter Musik, ohne Quantisierung auf festes BPM umwandeln. Benötigt Noten- und Referenzklick-MIDI.",
+    "isAccessibleForFree": true,
+    "url": "https://tempowarp.github.io/de/",
+    "inLanguage": ["en", "ru"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <header class="site-header">
+    <a class="wordmark" href="/de/" aria-label="MIDI TempoWarp, Startseite"><img class="wordmark-mark" src="../assets/logo.webp" alt="" width="34" height="34"><span>MIDI <strong>TempoWarp</strong></span></a>
+    <nav class="header-nav" aria-label="Hauptnavigation">
+      <a href="#how-it-works">Funktionsweise</a>
+      <a href="#use-cases">Anwendungen</a>
+      
+      <details class="lang"><summary aria-label="Sprache: Deutsch">Deutsch</summary><ul><li><a href="/" lang="en" hreflang="en">English</a></li><li><a href="/ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a></li><li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/" lang="de" hreflang="de" aria-current="page">Deutsch</a></li></ul></details>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> MIDI-Timing-Transformation</p>
+        <h1>MIDI mit variablem Tempo.<br><span>Festes BPM.</span></h1>
+        <!-- Чтобы включить загрузку, замените <button ... disabled> на <a class="download" href="/TempoWarp-Windows.zip" download> (для Android: /TempoWarp-Android.apk), </button> на </a> и удалите <small>. -->
+        <div class="downloads">
+          <button type="button" class="download" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8.5v8.5H3zM12.5 3H21v8.5h-8.5zM3 12.5h8.5V21H3zM12.5 12.5H21V21h-8.5z"/></svg><span>Für Windows herunterladen<small>Demnächst verfügbar</small></span></button>
+          <button type="button" class="download" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a8 8 0 0 1 16 0zM7.6 8.2 6 5.5l1-.6 1.6 2.8zM16.4 8.2 18 5.5l-1-.6-1.6 2.8z"/></svg><span>Für Android herunterladen<small>Demnächst verfügbar</small></span></button>
+        </div>
+        <p class="hero-lead">Wandle MIDI-Parts mit wechselndem Tempo in eine MIDI-Datei mit konstantem BPM um und erhalte dabei das natürliche Timing des Spiels.</p>
+        <div class="hero-actions">
+          
+          <a class="button button-primary" href="#how-it-works">So funktioniert es</a>
+        </div>
+        <div class="hero-facts" role="group" aria-label="Angaben zur App">
+          <span>Windows 10/11</span><i aria-hidden="true"></i><span>Android</span><i aria-hidden="true"></i><span>Kostenlos</span><i aria-hidden="true"></i><span>Offline</span>
+        </div>
+      </div>
+      <div class="hero-visual" role="group" aria-label="Schema der MIDI-Umwandlung">
+        <div class="visual-orbit orbit-one"></div>
+        <div class="visual-orbit orbit-two"></div>
+        <div class="flow-card input-card">
+          <span class="flow-kicker">EINGABE 01</span>
+          <strong>Noten-MIDI</strong>
+          <span class="flow-caption">Musikalischer Part</span>
+          <div class="note-preview" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+        </div>
+        <div class="flow-card input-card input-card-second">
+          <span class="flow-kicker">EINGABE 02</span>
+          <strong>Referenzklick-MIDI</strong>
+          <span class="flow-caption">Ursprüngliches Timing</span>
+          <div class="click-preview" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b></div>
+        </div>
+        <div class="flow-join" aria-hidden="true"><span></span><span></span></div>
+        <div class="warp-core"><span class="warp-symbol">↝</span><strong>TempoWarp</strong><small>Transformation der Time-Map</small></div>
+        <div class="flow-arrow" aria-hidden="true">↓</div>
+        <div class="flow-card output-card">
+          <span class="flow-kicker">ERGEBNIS</span>
+          <strong>MIDI mit festem BPM</strong>
+          <span class="flow-caption">Bereit für den Import in eine DAW</span>
+          <div class="output-preview" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap intro-section">
+      <div class="section-heading">
+        <p class="eyebrow">Die Idee</p>
+        <h2>Ein anderer Umgang mit wechselndem Tempo</h2>
+      </div>
+      <div class="intro-copy">
+        <p>Folgt ein MIDI-Part einem wechselnden Tempo, lässt er sich oft nur schwer in ein Projekt mit festem BPM übernehmen. Gewöhnliche Quantisierung kann natürliche Timing-Abweichungen entfernen und das Spielgefühl verändern, und manuelles Bearbeiten kostet viel Zeit.</p>
+        <p>TempoWarp soll diesen Vorgang einfacher machen. Anhand von Referenzklicks erstellt es eine Time-Map (MIDI-Tempo-Mapping) und überträgt die Notenpositionen auf ein konstantes Tempo.</p>
+      </div>
+    </section>
+
+    <section class="section-wrap" id="how-it-works">
+      <div class="section-heading">
+        <p class="eyebrow">Funktionsweise</p>
+        <h2>Zwei MIDI-Dateien hinein.<br><span>Eine MIDI-Datei mit festem Tempo heraus.</span></h2>
+        <p class="section-subtitle">Eine Schritt-für-Schritt-Anleitung findest du auch in der App über die Schaltfläche [?].</p>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card">
+          <span class="step-number">01</span>
+          <h3>Noten-MIDI wählen</h3>
+          <p>Wähle den MIDI-Part mit den Noten, die umgewandelt werden sollen.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">02</span>
+          <h3>Referenzklick-MIDI wählen</h3>
+          <p>Wähle die MIDI-Datei, deren Referenzklicks das Timing des ursprünglichen Spiels abbilden.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">03</span>
+          <h3>Ziel-BPM festlegen</h3>
+          <p>Wähle das gewünschte konstante Tempo und die Einstellungen der Umwandlung.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">04</span>
+          <h3>Umwandeln</h3>
+          <p>TempoWarp überträgt die Notenpositionen und erzeugt eine neue MIDI-Datei mit konstantem Tempo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-wrap distinction-section">
+      <div class="distinction-panel">
+        <div class="distinction-label">Wichtiger Unterschied</div>
+        <h2>Keine gewöhnliche Quantisierung.</h2>
+        <p>TempoWarp verschiebt nicht einfach jede Note auf die nächste Rasterposition. Es nutzt die Zeitinformationen zwischen den Referenzklicks, um den MIDI-Part umzuwandeln, und hilft so, das natürliche Rhythmusgefühl und die Timing-Abweichungen des Spiels zu erhalten.</p>
+      </div>
+    </section>
+
+    <section class="section-wrap use-section" id="use-cases">
+      <div class="section-heading">
+        <p class="eyebrow">Anwendungen</p>
+        <h2>Wann hilft TempoWarp?</h2>
+      </div>
+      <div class="use-grid">
+        <article class="use-card">
+          
+          <h3>KI-generierte Musik</h3>
+          <p>Mit generativen Werkzeugen erzeugte Musik kann Temposchwankungen enthalten. TempoWarp extrahiert kein MIDI aus Audio. Wurde das Audio mit einem anderen Werkzeug in MIDI umgewandelt, hilft es, den Part an ein festes BPM anzupassen. Beispielsweise kann aus Suno Studio oder Mureka exportiertes MIDI als Notendatei dienen; ein separates Klick-MIDI bleibt nötig, und TempoWarp ist mit diesen Diensten nicht verbunden.</p>
+        </article>
+        <article class="use-card">
+          
+          <h3>Natürliche Tempowechsel</h3>
+          <p>Wer ohne striktes Metronom spielt, wird womöglich ganz natürlich schneller oder langsamer. TempoWarp hilft, den MIDI-Part an ein konstantes Tempo anzupassen und seine Timing-Eigenheiten zu bewahren.</p>
+        </article>
+        <article class="use-card">
+          
+          <h3>Arbeiten mit DAWs</h3>
+          <p>TempoWarp ist ein eigenes Werkzeug zum Umwandeln von MIDI mit variablem Tempo für FL Studio und andere DAWs mit MIDI-Import, auch unter Android.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-wrap facts-section">
+      <div class="fact-block">
+        <span class="fact-icon" aria-hidden="true">⌁</span>
+        <div><h3>Funktioniert offline</h3><p>TempoWarp läuft direkt auf deinem Gerät und braucht keine Internetverbindung.</p></div>
+      </div>
+      <div class="fact-block">
+        <span class="fact-icon" aria-hidden="true">▣</span>
+        <div><h3>Lokale Verarbeitung</h3><p>Alle MIDI-Umwandlungen erfolgen lokal. Deine Dateien werden weder hochgeladen noch an einen Server gesendet.</p></div>
+      </div>
+      <div class="fact-block">
+        <span class="fact-icon" aria-hidden="true">∞</span>
+        <div><h3>Windows und Android</h3><p>Unterstützt Windows 10/11 und Android, mit englischer und russischer Oberfläche. Der MIDI-Tempo-Konverter lässt sich direkt auf einem Android-Gerät verwenden.</p></div>
+      </div>
+    </section>
+
+    <section class="section-wrap faq-section" id="faq">
+      <div class="section-heading">
+        <p class="eyebrow">FAQ</p>
+        <h2>Häufige Fragen</h2>
+      </div>
+      <div class="faq-list">
+        <details><summary>Verarbeitet TempoWarp Audiodateien?</summary><p>Nein. TempoWarp arbeitet mit MIDI. Benötigt werden eine MIDI-Datei mit Noten und eine separate MIDI-Datei mit Referenzklicks.</p></details>
+        <details><summary>Extrahiert TempoWarp Referenzklicks aus Audio?</summary><p>Nein. Die App verwendet eine Referenzklick-MIDI-Datei, die du bereitstellst.</p></details>
+        <details><summary>Ist TempoWarp ein Quantizer?</summary><p>Nein. Es überträgt Notenpositionen anhand der Zeitinformationen zwischen den Klicks, statt Noten nur am Raster auszurichten.</p></details>
+        <details><summary>Welche Plattformen werden unterstützt?</summary><p>TempoWarp unterstützt Windows 10/11 und Android.</p></details>
+        <details><summary>Ist eine Internetverbindung nötig?</summary><p>Nein. Die MIDI-Verarbeitung erfolgt auf dem Gerät, die App funktioniert offline.</p></details>
+        <details><summary>Wo finde ich die Anleitung?</summary><p>In der App gibt es eine Schritt-für-Schritt-Anleitung. Öffne sie über die Schaltfläche [?].</p></details>
+      </div>
+    </section>
+
+    <section class="section-wrap closing-section">
+      <div>
+        <p class="eyebrow">MIDI TempoWarp</p>
+        <h2>Wechselndes Tempo für den Workflow mit festem BPM.</h2>
+        <p>Kostenlos. Ohne Registrierung. Ohne Internetverbindung.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark footer-wordmark" href="/de/"><img class="wordmark-mark" src="../assets/logo.webp" alt="" width="34" height="34"><span>MIDI <strong>TempoWarp</strong></span></a>
+    <p>Die gesamte MIDI-Verarbeitung erfolgt lokal auf deinem Gerät.</p>
+    <div class="footer-links"><a href="/" lang="en">English</a><a href="/ru/" lang="ru">Русский</a><a href="/zh-cn/" lang="zh-CN">简体中文</a><a href="/ko/" lang="ko">한국어</a><a href="/fr/" lang="fr">Français</a></div>
+  </footer>
+</body>
+</html>

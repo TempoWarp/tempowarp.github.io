@@ -3,27 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MIDI TempoWarp | Преобразование MIDI с плавающим темпом</title>
-  <meta name="description" content="Преобразование MIDI с плавающим темпом в постоянный BPM без обычной квантизации. Нужны MIDI с нотами и MIDI с опорными кликами. Windows и Android.">
+  <title>MIDI TempoWarp | Конвертер MIDI с плавающим темпом в постоянный BPM</title>
+  <meta name="description" content="MIDI с плавающим темпом, в том числе из нейросетевой музыки, в постоянный BPM без квантизации. Нужны MIDI с нотами и MIDI с опорными кликами.">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://tempowarp.github.io/ru/">
   <link rel="alternate" hreflang="en" href="https://tempowarp.github.io/">
   <link rel="alternate" hreflang="ru" href="https://tempowarp.github.io/ru/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tempowarp.github.io/zh-cn/">
+  <link rel="alternate" hreflang="ko" href="https://tempowarp.github.io/ko/">
+  <link rel="alternate" hreflang="fr" href="https://tempowarp.github.io/fr/">
+  <link rel="alternate" hreflang="de" href="https://tempowarp.github.io/de/">
   <link rel="alternate" hreflang="x-default" href="https://tempowarp.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MIDI TempoWarp">
-  <meta property="og:title" content="MIDI TempoWarp | Преобразование MIDI с плавающим темпом">
-  <meta property="og:description" content="Преобразуйте MIDI с меняющимся темпом в MIDI с постоянным BPM, сохраняя естественную ритмику исполнения.">
+  <meta property="og:title" content="MIDI TempoWarp | Конвертер MIDI с плавающим темпом в постоянный BPM">
+  <meta property="og:description" content="MIDI с плавающим темпом, в том числе из нейросетевой музыки, в постоянный BPM без квантизации. Нужны MIDI с нотами и MIDI с опорными кликами.">
   <meta property="og:url" content="https://tempowarp.github.io/ru/">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
   <meta property="og:image" content="https://tempowarp.github.io/assets/social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Тёмная космическая туманность">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="MIDI TempoWarp | Преобразование MIDI с плавающим темпом">
-  <meta name="twitter:description" content="Преобразование MIDI с плавающим темпом в постоянный BPM без обычной квантизации. Нужны MIDI с нотами и MIDI с опорными кликами. Windows и Android.">
+  <meta name="twitter:title" content="MIDI TempoWarp | Конвертер MIDI с плавающим темпом в постоянный BPM">
+  <meta name="twitter:description" content="MIDI с плавающим темпом, в том числе из нейросетевой музыки, в постоянный BPM без квантизации. Нужны MIDI с нотами и MIDI с опорными кликами.">
   <meta name="twitter:image" content="https://tempowarp.github.io/assets/social.jpg">
   <meta name="twitter:image:alt" content="Тёмная космическая туманность">
   <meta name="theme-color" content="#090d19">
@@ -52,7 +60,7 @@
       <a href="#how-it-works">Как работает</a>
       <a href="#use-cases">Применение</a>
       
-      <a class="language-link" href="/" lang="en">English</a>
+      <details class="lang"><summary aria-label="Язык: Русский">Русский</summary><ul><li><a href="/" lang="en" hreflang="en">English</a></li><li><a href="/ru/" lang="ru" hreflang="ru" aria-current="page">Русский</a></li><li><a href="/zh-cn/" lang="zh-CN" hreflang="zh-CN">简体中文</a></li><li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li></ul></details>
     </nav>
   </header>
 
@@ -61,6 +69,11 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="eyebrow-dot"></span> Преобразование времени MIDI</p>
         <h1>MIDI с плавающим темпом.<br><span>Постоянный BPM.</span></h1>
+        <!-- Чтобы включить загрузку, замените <button ... disabled> на <a class="download" href="/TempoWarp-Windows.zip" download> (для Android: /TempoWarp-Android.apk), </button> на </a> и удалите <small>. -->
+        <div class="downloads">
+          <button type="button" class="download" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8.5v8.5H3zM12.5 3H21v8.5h-8.5zM3 12.5h8.5V21H3zM12.5 12.5H21V21h-8.5z"/></svg><span>Скачать для Windows<small>Скоро будет доступно</small></span></button>
+          <button type="button" class="download" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a8 8 0 0 1 16 0zM7.6 8.2 6 5.5l1-.6 1.6 2.8zM16.4 8.2 18 5.5l-1-.6-1.6 2.8z"/></svg><span>Скачать для Android<small>Скоро будет доступно</small></span></button>
+        </div>
         <p class="hero-lead">Преобразуйте MIDI-партии с меняющимся темпом в MIDI с постоянным BPM, сохраняя естественную ритмику и временные особенности исходного исполнения.</p>
         <div class="hero-actions">
           
@@ -133,7 +146,7 @@
     <section class="section-wrap use-section" id="use-cases">
       <div class="section-heading"><p class="eyebrow">Применение</p><h2>В каких случаях пригодится TempoWarp?</h2></div>
       <div class="use-grid">
-        <article class="use-card"><h3>Музыка, созданная нейросетями</h3><p>Музыка, созданная генеративными инструментами, может содержать изменения темпа. Сам TempoWarp не извлекает MIDI из аудио. Если аудио уже преобразовано в MIDI, TempoWarp поможет адаптировать полученную партию к постоянному BPM.</p></article>
+        <article class="use-card"><h3>Музыка, созданная нейросетями</h3><p>Музыка, созданная генеративными инструментами, может содержать изменения темпа. Сам TempoWarp не извлекает MIDI из аудио. Если аудио уже преобразовано в MIDI, TempoWarp поможет адаптировать полученную партию к постоянному BPM. Например, MIDI, экспортированный из Suno Studio или Mureka, может служить файлом с нотами; отдельный MIDI с кликами всё равно нужен, а интеграции с этими сервисами у TempoWarp нет.</p></article>
         <article class="use-card"><h3>Естественные изменения темпа</h3><p>Если музыкант играет без строгого метронома, темп может естественным образом ускоряться и замедляться. TempoWarp поможет адаптировать MIDI-партию к постоянному темпу, сохранив особенности её ритмики.</p></article>
         <article class="use-card"><h3>Работа с музыкальными программами</h3><p>TempoWarp предоставляет отдельный инструмент для преобразования MIDI с плавающим темпом при работе во FL Studio и других DAW, поддерживающих импорт MIDI, включая Android-приложения.</p></article>
       </div>
@@ -159,19 +172,13 @@
 
     <section class="section-wrap closing-section">
       <div><p class="eyebrow">MIDI TempoWarp</p><h2>Перенесите MIDI с меняющимся темпом в проект с постоянным BPM.</h2><p>Бесплатно. Без регистрации. Без подключения к интернету.</p></div>
-      <!-- DOWNLOADS: удалите эту строку после публикации файлов в Releases
-      <div class="hero-actions">
-        <a class="button button-primary" href="https://github.com/TempoWarp/TempoWarp.github.io/releases/latest/download/MIDI-TempoWarp-Windows.zip">Скачать для Windows</a>
-        <a class="button button-primary" href="https://github.com/TempoWarp/TempoWarp.github.io/releases/latest/download/MIDI-TempoWarp-Android.apk">Скачать для Android</a>
-      </div>
-      и эту строку DOWNLOADS -->
     </section>
   </main>
 
   <footer class="site-footer">
     <a class="wordmark footer-wordmark" href="/"><img class="wordmark-mark" src="../assets/logo.webp" alt="" width="34" height="34"><span>MIDI <strong>TempoWarp</strong></span></a>
     <p>Все преобразования MIDI выполняются локально на вашем устройстве.</p>
-    <div class="footer-links"><a href="/" lang="en">English</a></div>
+    <div class="footer-links"><a href="/" lang="en">English</a><a href="/zh-cn/" lang="zh-CN">简体中文</a><a href="/ko/" lang="ko">한국어</a><a href="/fr/" lang="fr">Français</a><a href="/de/" lang="de">Deutsch</a></div>
   </footer>
 </body>
 </html>

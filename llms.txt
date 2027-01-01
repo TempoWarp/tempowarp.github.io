@@ -4,6 +4,10 @@
 
 Official website: https://tempowarp.github.io/
 Russian page: https://tempowarp.github.io/ru/
+Chinese (Simplified) page: https://tempowarp.github.io/zh-cn/
+Korean page: https://tempowarp.github.io/ko/
+French page: https://tempowarp.github.io/fr/
+German page: https://tempowarp.github.io/de/
 
 ## What it does
 
@@ -25,6 +29,10 @@ TempoWarp processes MIDI files. It does not process audio files, extract MIDI no
 - MIDI parts converted from generative music audio.
 - Live performances with natural tempo variations.
 - Preparing variable-tempo MIDI for use in FL Studio and other DAWs that support MIDI import, including Android DAWs.
+
+## AI-generated music workflow
+
+MIDI obtained from AI-generated music or its stems with external tools can be used as the Note MIDI (for example, MIDI exported from Suno Studio or Mureka). A separate Reference Click MIDI is still required. TempoWarp has no direct integration with any music generation or stem separation service.
 
 ## Platforms and languages
 

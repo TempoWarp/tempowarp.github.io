@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MIDI TempoWarp | 可变速度 MIDI 转固定 BPM 转换器</title>
+  <meta name="description" content="将可变速度 MIDI（包括由 AI 生成音乐得到的 MIDI）转换为固定 BPM，无需量化。需要音符 MIDI 和参考点击 MIDI 两个文件。">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://tempowarp.github.io/zh-cn/">
+  <link rel="alternate" hreflang="en" href="https://tempowarp.github.io/">
+  <link rel="alternate" hreflang="ru" href="https://tempowarp.github.io/ru/">
+  <link rel="alternate" hreflang="zh-CN" href="https://tempowarp.github.io/zh-cn/">
+  <link rel="alternate" hreflang="ko" href="https://tempowarp.github.io/ko/">
+  <link rel="alternate" hreflang="fr" href="https://tempowarp.github.io/fr/">
+  <link rel="alternate" hreflang="de" href="https://tempowarp.github.io/de/">
+  <link rel="alternate" hreflang="x-default" href="https://tempowarp.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MIDI TempoWarp">
+  <meta property="og:title" content="MIDI TempoWarp | 可变速度 MIDI 转固定 BPM 转换器">
+  <meta property="og:description" content="将可变速度 MIDI（包括由 AI 生成音乐得到的 MIDI）转换为固定 BPM，无需量化。需要音符 MIDI 和参考点击 MIDI 两个文件。">
+  <meta property="og:url" content="https://tempowarp.github.io/zh-cn/">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:image" content="https://tempowarp.github.io/assets/social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="深色宇宙星云">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MIDI TempoWarp | 可变速度 MIDI 转固定 BPM 转换器">
+  <meta name="twitter:description" content="将可变速度 MIDI（包括由 AI 生成音乐得到的 MIDI）转换为固定 BPM，无需量化。需要音符 MIDI 和参考点击 MIDI 两个文件。">
+  <meta name="twitter:image" content="https://tempowarp.github.io/assets/social.jpg">
+  <meta name="twitter:image:alt" content="深色宇宙星云">
+  <meta name="theme-color" content="#090d19">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "MIDI TempoWarp",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": ["Windows 10", "Windows 11", "Android"],
+    "description": "将可变速度 MIDI（包括由 AI 生成音乐得到的 MIDI）转换为固定 BPM，无需量化。需要音符 MIDI 和参考点击 MIDI 两个文件。",
+    "isAccessibleForFree": true,
+    "url": "https://tempowarp.github.io/zh-cn/",
+    "inLanguage": ["en", "ru"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <a class="wordmark" href="/zh-cn/" aria-label="MIDI TempoWarp 首页"><img class="wordmark-mark" src="../assets/logo.webp" alt="" width="34" height="34"><span>MIDI <strong>TempoWarp</strong></span></a>
+    <nav class="header-nav" aria-label="主导航">
+      <a href="#how-it-works">工作原理</a>
+      <a href="#use-cases">应用场景</a>
+      
+      <details class="lang"><summary aria-label="语言: 简体中文">简体中文</summary><ul><li><a href="/" lang="en" hreflang="en">English</a></li><li><a href="/ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/zh-cn/" lang="zh-CN" hreflang="zh-CN" aria-current="page">简体中文</a></li><li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li></ul></details>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> MIDI 时间转换</p>
+        <h1>可变速度 MIDI。<br><span>固定 BPM。</span></h1>
+        <!-- Чтобы включить загрузку, замените <button ... disabled> на <a class="download" href="/TempoWarp-Windows.zip" download> (для Android: /TempoWarp-Android.apk), </button> на </a> и удалите <small>. -->
+        <div class="downloads">
+          <button type="button" class="download" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8.5v8.5H3zM12.5 3H21v8.5h-8.5zM3 12.5h8.5V21H3zM12.5 12.5H21V21h-8.5z"/></svg><span>下载 Windows 版<small>即将推出</small></span></button>
+          <button type="button" class="download" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a8 8 0 0 1 16 0zM7.6 8.2 6 5.5l1-.6 1.6 2.8zM16.4 8.2 18 5.5l-1-.6-1.6 2.8z"/></svg><span>下载 Android 版<small>即将推出</small></span></button>
+        </div>
+        <p class="hero-lead">将速度不断变化的 MIDI 声部转换为恒定 BPM 的 MIDI 文件，同时保留原始演奏的自然律动。</p>
+        <div class="hero-actions">
+          
+          <a class="button button-primary" href="#how-it-works">查看工作原理</a>
+        </div>
+        <div class="hero-facts" role="group" aria-label="应用信息">
+          <span>Windows 10/11</span><i aria-hidden="true"></i><span>Android</span><i aria-hidden="true"></i><span>免费</span><i aria-hidden="true"></i><span>离线可用</span>
+        </div>
+      </div>
+      <div class="hero-visual" role="group" aria-label="MIDI 转换流程示意图">
+        <div class="visual-orbit orbit-one"></div>
+        <div class="visual-orbit orbit-two"></div>
+        <div class="flow-card input-card">
+          <span class="flow-kicker">输入 01</span>
+          <strong>音符 MIDI</strong>
+          <span class="flow-caption">音乐声部</span>
+          <div class="note-preview" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+        </div>
+        <div class="flow-card input-card input-card-second">
+          <span class="flow-kicker">输入 02</span>
+          <strong>参考点击 MIDI</strong>
+          <span class="flow-caption">原始时间</span>
+          <div class="click-preview" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b></div>
+        </div>
+        <div class="flow-join" aria-hidden="true"><span></span><span></span></div>
+        <div class="warp-core"><span class="warp-symbol">↝</span><strong>TempoWarp</strong><small>时间映射转换</small></div>
+        <div class="flow-arrow" aria-hidden="true">↓</div>
+        <div class="flow-card output-card">
+          <span class="flow-kicker">输出</span>
+          <strong>固定 BPM MIDI</strong>
+          <span class="flow-caption">可导入 DAW</span>
+          <div class="output-preview" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap intro-section">
+      <div class="section-heading">
+        <p class="eyebrow">设计思路</p>
+        <h2>处理速度变化的另一种方式</h2>
+      </div>
+      <div class="intro-copy">
+        <p>当一段 MIDI 的速度不断变化时，把它放进固定 BPM 的工程往往并不容易。普通量化可能会抹掉自然的时值起伏，改变演奏的感觉，而手动编辑又很费时间。</p>
+        <p>TempoWarp 正是为了简化这一过程而开发的。它根据参考点击建立时间映射（MIDI 速度映射），再将音符位置转换到恒定速度上。</p>
+      </div>
+    </section>
+
+    <section class="section-wrap" id="how-it-works">
+      <div class="section-heading">
+        <p class="eyebrow">工作原理</p>
+        <h2>输入两个 MIDI 文件，<br><span>输出一个固定速度的 MIDI。</span></h2>
+        <p class="section-subtitle">应用内也提供分步指南，点击 [?] 按钮即可打开。</p>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card">
+          <span class="step-number">01</span>
+          <h3>选择音符 MIDI</h3>
+          <p>选择包含待转换音符的 MIDI 声部。</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">02</span>
+          <h3>选择参考点击 MIDI</h3>
+          <p>选择包含参考点击的 MIDI 文件，这些点击代表原始演奏的时间结构。</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">03</span>
+          <h3>设置目标 BPM</h3>
+          <p>选择所需的恒定速度和转换设置。</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">04</span>
+          <h3>转换</h3>
+          <p>TempoWarp 转换音符位置，并生成一个速度恒定的新 MIDI 文件。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-wrap distinction-section">
+      <div class="distinction-panel">
+        <div class="distinction-label">重要区别</div>
+        <h2>这不是普通量化。</h2>
+        <p>TempoWarp 并不是简单地把每个音符移到最近的网格位置，而是利用参考点击之间的时间信息来转换 MIDI 声部，有助于保留原始演奏的自然节奏感和时值变化。</p>
+      </div>
+    </section>
+
+    <section class="section-wrap use-section" id="use-cases">
+      <div class="section-heading">
+        <p class="eyebrow">应用场景</p>
+        <h2>TempoWarp 适用于哪些情况？</h2>
+      </div>
+      <div class="use-grid">
+        <article class="use-card">
+          
+          <h3>AI 生成音乐</h3>
+          <p>用生成式工具制作的音乐可能带有速度变化。TempoWarp 不会从音频中提取 MIDI。当音频已通过其他工具转换为 MIDI 后，它可以帮助将该声部适配到固定 BPM。 例如，从 Suno Studio 或 Mureka 导出的 MIDI 可作为音符文件；仍需单独的参考点击 MIDI，且 TempoWarp 未与这些服务集成。</p>
+        </article>
+        <article class="use-card">
+          
+          <h3>自然的速度变化</h3>
+          <p>乐手不跟随严格的节拍器演奏时，速度可能自然地加快或放慢。TempoWarp 帮助将 MIDI 声部适配到恒定速度，同时保留其时值特点。</p>
+        </article>
+        <article class="use-card">
+          
+          <h3>配合 DAW 使用</h3>
+          <p>TempoWarp 专门用于转换可变速度 MIDI，结果可用于 FL Studio 及其他支持导入 MIDI 的 DAW，包括 Android 上的 DAW。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-wrap facts-section">
+      <div class="fact-block">
+        <span class="fact-icon" aria-hidden="true">⌁</span>
+        <div><h3>离线工作</h3><p>TempoWarp 直接在您的设备上运行，使用时无需联网。</p></div>
+      </div>
+      <div class="fact-block">
+        <span class="fact-icon" aria-hidden="true">▣</span>
+        <div><h3>本地处理</h3><p>所有 MIDI 转换都在本地完成，您的文件不会上传或发送到服务器。</p></div>
+      </div>
+      <div class="fact-block">
+        <span class="fact-icon" aria-hidden="true">∞</span>
+        <div><h3>Windows 和 Android</h3><p>支持 Windows 10/11 和 Android，界面语言为英语和俄语。这款 MIDI 速度转换器可以直接在 Android 设备上使用。</p></div>
+      </div>
+    </section>
+
+    <section class="section-wrap faq-section" id="faq">
+      <div class="section-heading">
+        <p class="eyebrow">常见问题</p>
+        <h2>常见问题解答</h2>
+      </div>
+      <div class="faq-list">
+        <details><summary>TempoWarp 能处理音频文件吗？</summary><p>不能。TempoWarp 处理的是 MIDI 文件，需要一个包含音符的 MIDI 文件和一个单独的参考点击 MIDI 文件。</p></details>
+        <details><summary>TempoWarp 能从音频中提取参考点击吗？</summary><p>不能。应用使用您提供的参考点击 MIDI 文件作为输入。</p></details>
+        <details><summary>TempoWarp 是量化器吗？</summary><p>不是。它利用参考点击之间的时间信息转换音符位置，而不是简单地把音符吸附到最近的网格位置。</p></details>
+        <details><summary>支持哪些平台？</summary><p>TempoWarp 支持 Windows 10/11 和 Android。</p></details>
+        <details><summary>需要联网吗？</summary><p>不需要。MIDI 在设备本地处理，应用可离线使用。</p></details>
+        <details><summary>在哪里可以找到使用说明？</summary><p>应用内提供分步指南，点击 [?] 按钮即可打开。</p></details>
+      </div>
+    </section>
+
+    <section class="section-wrap closing-section">
+      <div>
+        <p class="eyebrow">MIDI TempoWarp</p>
+        <h2>让速度多变的 MIDI 融入固定 BPM 的制作流程。</h2>
+        <p>免费使用。无需注册。无需联网。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark footer-wordmark" href="/zh-cn/"><img class="wordmark-mark" src="../assets/logo.webp" alt="" width="34" height="34"><span>MIDI <strong>TempoWarp</strong></span></a>
+    <p>所有 MIDI 处理都在您的设备本地完成。</p>
+    <div class="footer-links"><a href="/" lang="en">English</a><a href="/ru/" lang="ru">Русский</a><a href="/ko/" lang="ko">한국어</a><a href="/fr/" lang="fr">Français</a><a href="/de/" lang="de">Deutsch</a></div>
+  </footer>
+</body>
+</html>

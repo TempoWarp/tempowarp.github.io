@@ -5,12 +5,60 @@
     <loc>https://tempowarp.github.io/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://tempowarp.github.io/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://tempowarp.github.io/ru/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tempowarp.github.io/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tempowarp.github.io/ko/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tempowarp.github.io/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tempowarp.github.io/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tempowarp.github.io/" />
   </url>
   <url>
     <loc>https://tempowarp.github.io/ru/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://tempowarp.github.io/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://tempowarp.github.io/ru/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tempowarp.github.io/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tempowarp.github.io/ko/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tempowarp.github.io/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tempowarp.github.io/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tempowarp.github.io/" />
+  </url>
+  <url>
+    <loc>https://tempowarp.github.io/zh-cn/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tempowarp.github.io/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tempowarp.github.io/ru/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tempowarp.github.io/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tempowarp.github.io/ko/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tempowarp.github.io/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tempowarp.github.io/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tempowarp.github.io/" />
+  </url>
+  <url>
+    <loc>https://tempowarp.github.io/ko/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tempowarp.github.io/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tempowarp.github.io/ru/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tempowarp.github.io/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tempowarp.github.io/ko/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tempowarp.github.io/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tempowarp.github.io/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tempowarp.github.io/" />
+  </url>
+  <url>
+    <loc>https://tempowarp.github.io/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tempowarp.github.io/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tempowarp.github.io/ru/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tempowarp.github.io/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tempowarp.github.io/ko/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tempowarp.github.io/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tempowarp.github.io/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tempowarp.github.io/" />
+  </url>
+  <url>
+    <loc>https://tempowarp.github.io/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tempowarp.github.io/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tempowarp.github.io/ru/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://tempowarp.github.io/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tempowarp.github.io/ko/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tempowarp.github.io/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tempowarp.github.io/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tempowarp.github.io/" />
   </url>
 </urlset>
