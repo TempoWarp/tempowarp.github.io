@@ -69,10 +69,15 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="eyebrow-dot"></span> MIDI timing transformation</p>
         <h1>Variable-tempo MIDI.<br><span>Fixed BPM.</span></h1>
-        <!-- Чтобы включить загрузку, замените <button ... disabled> на <a class="download" href="/TempoWarp-Windows.zip" download> (для Android: /TempoWarp-Android.apk), </button> на </a> и удалите <small>. -->
         <div class="downloads">
-          <button type="button" class="download" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8.5v8.5H3zM12.5 3H21v8.5h-8.5zM3 12.5h8.5V21H3zM12.5 12.5H21V21h-8.5z"/></svg><span>Download for Windows<small>Coming soon</small></span></button>
-          <button type="button" class="download" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a8 8 0 0 1 16 0zM7.6 8.2 6 5.5l1-.6 1.6 2.8zM16.4 8.2 18 5.5l-1-.6-1.6 2.8z"/></svg><span>Download for Android<small>Coming soon</small></span></button>
+          <a class="download" href="Tempowarp-win10x64.exe" download="Tempowarp-win10x64.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8.5v8.5H3zM12.5 3H21v8.5h-8.5zM3 12.5h8.5V21H3zM12.5 12.5H21V21h-8.5z"/></svg><span>Download for Windows</span></a>
+          <div class="android-download">
+            <button type="button" class="download" id="android-toggle" aria-expanded="false" aria-controls="android-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a8 8 0 0 1 16 0zM7.6 8.2 6 5.5l1-.6 1.6 2.8zM16.4 8.2 18 5.5l-1-.6-1.6 2.8z"/></svg><span>Download for Android</span></button>
+            <ul class="download-menu" id="android-menu" aria-labelledby="android-toggle" hidden>
+              <li><a class="download" href="Tempowarp-android-arm64.apk" download="Tempowarp-android-arm64.apk"><span>Download for ARM64<small>Standard modern 64-bit Android</small></span></a></li>
+              <li><a class="download" href="Tempowarp-android-arm32.apk" download="Tempowarp-android-arm32.apk"><span>Download for ARM32<small>(for oldest devices)</small></span></a></li>
+            </ul>
+          </div>
         </div>
         <p class="hero-lead">Convert MIDI parts with changing tempo into a constant-BPM MIDI file while preserving the natural timing of the original performance.</p>
         <div class="hero-actions">
@@ -227,5 +232,6 @@
     <p>All MIDI processing is performed locally on your device.</p>
     <div class="footer-links"><a href="/ru/" lang="ru">Русский</a><a href="/zh-cn/" lang="zh-CN">简体中文</a><a href="/ko/" lang="ko">한국어</a><a href="/fr/" lang="fr">Français</a><a href="/de/" lang="de">Deutsch</a></div>
   </footer>
+  <script src="assets/download-menu.js"></script>
 </body>
 </html>

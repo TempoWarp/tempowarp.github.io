@@ -69,10 +69,15 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="eyebrow-dot"></span> Преобразование времени MIDI</p>
         <h1>MIDI с плавающим темпом.<br><span>Постоянный BPM.</span></h1>
-        <!-- Чтобы включить загрузку, замените <button ... disabled> на <a class="download" href="/TempoWarp-Windows.zip" download> (для Android: /TempoWarp-Android.apk), </button> на </a> и удалите <small>. -->
         <div class="downloads">
-          <button type="button" class="download" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8.5v8.5H3zM12.5 3H21v8.5h-8.5zM3 12.5h8.5V21H3zM12.5 12.5H21V21h-8.5z"/></svg><span>Скачать для Windows<small>Скоро будет доступно</small></span></button>
-          <button type="button" class="download" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a8 8 0 0 1 16 0zM7.6 8.2 6 5.5l1-.6 1.6 2.8zM16.4 8.2 18 5.5l-1-.6-1.6 2.8z"/></svg><span>Скачать для Android<small>Скоро будет доступно</small></span></button>
+          <a class="download" href="../Tempowarp-win10x64.exe" download="Tempowarp-win10x64.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8.5v8.5H3zM12.5 3H21v8.5h-8.5zM3 12.5h8.5V21H3zM12.5 12.5H21V21h-8.5z"/></svg><span>Скачать для Windows</span></a>
+          <div class="android-download">
+            <button type="button" class="download" id="android-toggle" aria-expanded="false" aria-controls="android-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a8 8 0 0 1 16 0zM7.6 8.2 6 5.5l1-.6 1.6 2.8zM16.4 8.2 18 5.5l-1-.6-1.6 2.8z"/></svg><span>Скачать для Android</span></button>
+            <ul class="download-menu" id="android-menu" aria-labelledby="android-toggle" hidden>
+              <li><a class="download" href="../Tempowarp-android-arm64.apk" download="Tempowarp-android-arm64.apk"><span>Скачать для ARM64<small>Стандартная современная 64-битная версия Android</small></span></a></li>
+              <li><a class="download" href="../Tempowarp-android-arm32.apk" download="Tempowarp-android-arm32.apk"><span>Скачать для ARM32<small>(для старых устройств)</small></span></a></li>
+            </ul>
+          </div>
         </div>
         <p class="hero-lead">Преобразуйте MIDI-партии с меняющимся темпом в MIDI с постоянным BPM, сохраняя естественную ритмику и временные особенности исходного исполнения.</p>
         <div class="hero-actions">
@@ -180,5 +185,6 @@
     <p>Все преобразования MIDI выполняются локально на вашем устройстве.</p>
     <div class="footer-links"><a href="/" lang="en">English</a><a href="/zh-cn/" lang="zh-CN">简体中文</a><a href="/ko/" lang="ko">한국어</a><a href="/fr/" lang="fr">Français</a><a href="/de/" lang="de">Deutsch</a></div>
   </footer>
+  <script src="../assets/download-menu.js"></script>
 </body>
 </html>

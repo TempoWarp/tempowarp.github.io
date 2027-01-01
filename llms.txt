@@ -40,8 +40,6 @@ MIDI obtained from AI-generated music or its stems with external tools can be us
 - Android
 - English and Russian interfaces
 
-This website does not currently provide download links.
-
 ## Privacy and availability
 
 TempoWarp is free to use and does not require registration or an internet connection. MIDI processing is performed locally on the user's device. MIDI files are not uploaded or sent to a server.

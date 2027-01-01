@@ -69,10 +69,15 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="eyebrow-dot"></span> MIDI 时间转换</p>
         <h1>可变速度 MIDI。<br><span>固定 BPM。</span></h1>
-        <!-- Чтобы включить загрузку, замените <button ... disabled> на <a class="download" href="/TempoWarp-Windows.zip" download> (для Android: /TempoWarp-Android.apk), </button> на </a> и удалите <small>. -->
         <div class="downloads">
-          <button type="button" class="download" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8.5v8.5H3zM12.5 3H21v8.5h-8.5zM3 12.5h8.5V21H3zM12.5 12.5H21V21h-8.5z"/></svg><span>下载 Windows 版<small>即将推出</small></span></button>
-          <button type="button" class="download" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a8 8 0 0 1 16 0zM7.6 8.2 6 5.5l1-.6 1.6 2.8zM16.4 8.2 18 5.5l-1-.6-1.6 2.8z"/></svg><span>下载 Android 版<small>即将推出</small></span></button>
+          <a class="download" href="../Tempowarp-win10x64.exe" download="Tempowarp-win10x64.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h8.5v8.5H3zM12.5 3H21v8.5h-8.5zM3 12.5h8.5V21H3zM12.5 12.5H21V21h-8.5z"/></svg><span>下载 Windows 版</span></a>
+          <div class="android-download">
+            <button type="button" class="download" id="android-toggle" aria-expanded="false" aria-controls="android-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a8 8 0 0 1 16 0zM7.6 8.2 6 5.5l1-.6 1.6 2.8zM16.4 8.2 18 5.5l-1-.6-1.6 2.8z"/></svg><span>下载 Android 版</span></button>
+            <ul class="download-menu" id="android-menu" aria-labelledby="android-toggle" hidden>
+              <li><a class="download" href="../Tempowarp-android-arm64.apk" download="Tempowarp-android-arm64.apk"><span>下载 ARM64 版<small>标准的现代 64 位 Android 版本</small></span></a></li>
+              <li><a class="download" href="../Tempowarp-android-arm32.apk" download="Tempowarp-android-arm32.apk"><span>下载 ARM32 版<small>（适用于旧设备）</small></span></a></li>
+            </ul>
+          </div>
         </div>
         <p class="hero-lead">将速度不断变化的 MIDI 声部转换为恒定 BPM 的 MIDI 文件，同时保留原始演奏的自然律动。</p>
         <div class="hero-actions">
@@ -227,5 +232,6 @@
     <p>所有 MIDI 处理都在您的设备本地完成。</p>
     <div class="footer-links"><a href="/" lang="en">English</a><a href="/ru/" lang="ru">Русский</a><a href="/ko/" lang="ko">한국어</a><a href="/fr/" lang="fr">Français</a><a href="/de/" lang="de">Deutsch</a></div>
   </footer>
+  <script src="../assets/download-menu.js"></script>
 </body>
 </html>
