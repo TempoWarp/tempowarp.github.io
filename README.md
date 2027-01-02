@@ -116,7 +116,7 @@ Your files are processed locally on your device. Normal processing needs no acco
 
 ## Languages
 
-The app is available in English and Russian. The [website](https://tempowarp.github.io/) has six language versions.
+The app is available in English, Russian and other languages. The [website](https://tempowarp.github.io/) has six language versions.
 
 ## Feedback
 
