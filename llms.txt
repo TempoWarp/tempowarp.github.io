@@ -38,7 +38,7 @@ MIDI obtained from AI-generated music or its stems with external tools can be us
 
 - Windows 10/11
 - Android
-- English and Russian interfaces
+- English, Russian and other languages. The app has six language versions.
 
 ## Privacy and availability
 
